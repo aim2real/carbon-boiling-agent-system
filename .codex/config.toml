@@ -1,0 +1,20 @@
+# Purpose: enable subagents and define their routing descriptions/config files. Example: A1 uses the researcher role settings in agents/A1-researcher.toml.
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 4
+
+[agents.A1_researcher]
+description = "Research the assigned model problem, inspect A4's diagnosis, and send A0 one evidence-backed implementation proposal for routing to A2. Apply the cycle rules in AGENTS.md."
+config_file = "agents/A1-researcher.toml"
+
+[agents.A2_coder]
+description = "Implement the specific experiment requested by A1 in an isolated experiment directory and report the changed files to A0."
+config_file = "agents/A2-coder.toml"
+
+[agents.A3_tester]
+description = "Train the requested candidate, calculate MAE and NMAE on the specified splits, run required physics checks, and report only to A0."
+config_file = "agents/A3-tester.toml"
+
+[agents.A4_data_analyst]
+description = "Inspect the experiment dataset and large residuals with the Data plugin when its analysis tools are available; report likely omitted or misused factors to A0 for forwarding to A1."
+config_file = "agents/A4-data-analyst.toml"

@@ -1,0 +1,11 @@
+# Purpose: keep credentials, local datasets, and generated scratch files out of Git. Example: ignore .env while tracking .env.example.
+.env
+.env.*
+!.env.example
+data/private/
+data/cache/
+__pycache__/
+*.pyc
+
+/experiments/*
+!/experiments/.gitkeep

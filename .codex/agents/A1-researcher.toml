@@ -1,0 +1,2 @@
+# Purpose: hold A1-specific Codex settings. Example: set model_reasoning_effort = "high" if this role needs deeper analysis and that value is supported by the installed Codex version.
+# Keep task procedures in .agents/skills/research-and-literature/SKILL.md.

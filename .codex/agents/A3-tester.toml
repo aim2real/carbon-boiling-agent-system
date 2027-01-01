@@ -1,0 +1,2 @@
+# Purpose: hold A3-specific Codex settings. Example: use a focused reasoning effort for repeatable train/evaluate/check runs.
+# Keep evaluation procedures in .agents/skills/training-and-test/SKILL.md.
